@@ -1,0 +1,180 @@
+Nice, that’s the right move 👍
+A clean **README.md** makes your tool look *real* and professional.
+
+Below is a **ready-to-use README** for your **CLI Kali scanner**.
+You can copy-paste this directly into `README.md`.
+
+---
+
+# 🛡️ Kali CLI Scanner
+
+An **all-in-one CLI pentesting scanner** for Kali Linux that automates reconnaissance and vulnerability scanning using **Nmap**, **Nikto**, and **Metasploit auxiliary modules**, then generates a clean **HTML report**.
+
+⚠️ **For authorized security testing only.**
+
+---
+
+## ✨ Features
+
+* ✅ Simple **CLI interface**
+* 🔍 Automated scanning:
+
+  * Nmap (ports & services)
+  * Nikto (web vulnerabilities)
+  * Metasploit auxiliary scanners (optional)
+* 📄 Automatic **HTML report generation**
+* 🧩 Modular and easy to extend
+* 💻 Lightweight (Bash-based)
+
+---
+
+## 📦 Requirements
+
+* Kali Linux (recommended)
+* Installed tools:
+
+  * `nmap`
+  * `nikto`
+  * `metasploit-framework`
+
+---
+
+## 🧰 Installation
+
+### 1️⃣ Update system
+
+```bash
+sudo apt update && sudo apt upgrade -y
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+sudo apt install -y nmap nikto metasploit-framework
+```
+
+### 3️⃣ Clone or create the tool
+
+```bash
+mkdir -p ~/kali_cli_scanner
+cd ~/kali_cli_scanner
+```
+
+Create the script:
+
+```bash
+nano kali_scan.sh
+```
+
+Paste the tool code, then save and exit.
+
+### 4️⃣ Make executable
+
+```bash
+chmod +x kali_scan.sh
+```
+
+---
+
+## 🚀 Usage
+
+### Quick scan
+
+```bash
+./kali_scan.sh -t example.com
+```
+
+### Full scan (includes Metasploit auxiliary)
+
+```bash
+./kali_scan.sh -t example.com -f
+```
+
+---
+
+## ⚙️ Command-line Options
+
+| Option | Description                                    |
+| ------ | ---------------------------------------------- |
+| `-t`   | Target domain or IP                            |
+| `-f`   | Full scan (enables Metasploit auxiliary scans) |
+
+---
+
+## 📂 Output Structure
+
+```
+kali_cli_scanner/
+└── reports/
+    └── target/
+        ├── nmap.txt
+        ├── nikto.txt
+        ├── msf.txt
+        └── report.html
+```
+
+Open the report:
+
+```bash
+xdg-open reports/target/report.html
+```
+
+---
+
+## 📄 HTML Report Includes
+
+* Target information
+* Scan date
+* Nmap results (ports & services)
+* Nikto findings
+* Metasploit auxiliary output (if enabled)
+* Authorization disclaimer
+
+---
+
+## 🔐 Legal Disclaimer
+
+This tool is intended **only for ethical penetration testing**.
+
+You must have **explicit written permission** from the system owner before scanning any target.
+
+The author assumes **no liability** for misuse or damage caused by this tool.
+
+---
+
+## 🧠 Roadmap / Future Enhancements
+
+* Subdomain enumeration (Amass, Subfinder)
+* CVE auto-matching & severity scoring
+* JSON output support
+* PDF report export
+* Advanced Nmap profiles
+* Plugin-based architecture
+
+---
+
+## 🤝 Contributing
+
+Pull requests and improvements are welcome.
+
+Ideas:
+
+* Better parsing
+* Report styling
+* Additional scanners
+* Performance optimizations
+
+---
+
+## 📜 License
+
+This project is provided for **educational and research purposes**.
+
+---
+
+## ⭐ Final Note
+
+CLI tools are the backbone of real-world pentesting.
+This project is designed to be **simple, transparent, and extensible**.
+
+Happy hacking — responsibly 💀💻
